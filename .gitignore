@@ -1,0 +1,6 @@
+.DS_Store
+build/
+dist/WinFeel.app/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
